@@ -423,7 +423,7 @@ Generado desde `engine/episodes.py` (edita allí y vuelve a renderizar).
 🎙️ Si este video te ha servido, suscríbete y activa la campana: vamos a subir guías de GTA 6 cada día. Y cuéntame en los comentarios qué quieres que tratemos después.
 
 
-## 19 · 15 DUDAS de GTA 6 respondidas en 3 minutos
+## 19 · 15 DUDAS de GTA 6 respondidas en 1 minuto
 
 **1. [Gancho: «15 DUDAS» / RESPUESTAS RÁPIDAS]**  
 🎙️ Las quince preguntas que más se buscan sobre GTA 6, respondidas a toda velocidad. Vamos.

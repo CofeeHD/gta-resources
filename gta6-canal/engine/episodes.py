@@ -413,8 +413,8 @@ EPISODES = [
 # ---------------------------------------------------------------- 19
 {
  "id": "19", "slug": "preguntas-rapidas",
- "title": "15 DUDAS de GTA 6 respondidas en 3 minutos",
- "thumb": {"top": "RESPUESTAS RÁPIDAS", "big": "15 DUDAS", "sub": "GTA 6 EN 3 MINUTOS", "badge": "?"},
+ "title": "15 DUDAS de GTA 6 respondidas en 1 minuto",
+ "thumb": {"top": "RESPUESTAS RÁPIDAS", "big": "15 DUDAS", "sub": "GTA 6 EN 1 MINUTO", "badge": "?"},
  "tags": ["gta 6 preguntas", "gta 6 dudas", "gta 6 faq", "gta 6 precio", "gta 6 online", "gta 6 pc", "gta 6 cuanto pesa", "gta 6"],
  "blurb": "Las preguntas más buscadas sobre GTA 6, respondidas rápido: fecha, precio, plataformas, tamaño, online, PC, protagonistas y mapa.",
  "scenes": [
