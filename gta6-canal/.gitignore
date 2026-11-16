@@ -1,0 +1,4 @@
+.cache/
+salida/**/_*.wav
+salida/**/_video.mp4
+__pycache__/
