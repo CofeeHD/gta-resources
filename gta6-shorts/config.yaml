@@ -1,0 +1,111 @@
+# ============================================================
+#  GTA 6 Shorts – configuración principal
+# ============================================================
+
+channel:
+  name: ""                 # Opcional. Se usa en la descripción; NO se pone como marca de agua.
+  language: es-419         # español latino
+
+claude:
+  model: claude-opus-5-5
+  research_effort: high    # low | medium | high | xhigh | max
+  script_effort: high
+  max_web_searches: 8
+
+research:
+  # Fuentes por nivel de confianza. El modelo debe priorizar en este orden.
+  official_domains:
+    - rockstargames.com
+    - x.com/RockstarGames
+    - instagram.com/rockstargames
+    - youtube.com/@RockstarGames
+    - take2games.com          # comunicados a inversionistas (fechas oficiales)
+  trusted_media_domains:
+    - ign.com
+    - gamespot.com
+    - polygon.com
+    - eurogamer.net
+    - kotaku.com
+    - theverge.com
+    - bloomberg.com
+    - 3djuegos.com
+    - vandal.elespanol.com
+    - xataka.com
+  # Titulares RSS que se le pasan al modelo como pistas (no como verdad).
+  rss_feeds:
+    - https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+Rockstar&hl=es-419&gl=MX&ceid=MX:es-419
+    - https://news.google.com/rss/search?q=%22GTA+VI%22+Rockstar&hl=en-US&gl=US&ceid=US:en
+  max_rss_items: 25
+
+categories:
+  - noticias
+  - secretos_curiosidades
+  - detalles_trailers
+  - gta5_vs_gta6
+  - personajes
+  - vehiculos_armas_propiedades
+  - mecanicas
+  - mapa_ubicaciones
+  - teorias
+  - guias_trucos
+  - actualizaciones_rockstar
+  - easter_eggs
+
+tts:
+  provider: edge           # edge (gratis) | elevenlabs | offline (solo pruebas: sin voz)
+  edge_voice: es-MX-JorgeNeural   # alternativas masculinas: es-US-AlonsoNeural, es-CO-GonzaloNeural
+  edge_rate: "+12%"        # ritmo juvenil/dinámico
+  edge_pitch: "+0Hz"
+  elevenlabs_voice_id: ""  # requiere ELEVENLABS_API_KEY
+  elevenlabs_model: eleven_multilingual_v2
+
+video:
+  width: 1080
+  height: 1920
+  fps: 30                  # 30 o 60
+  min_seconds: 30
+  max_seconds: 60
+  transition_seconds: 0.3
+  crf: 18
+  preset: medium
+  end_padding: 0.6
+
+style:
+  # Estilo visual por defecto: "Vice City neón" (rosa/cian/atardecer), editable.
+  preset: vice_neon
+  palette:
+    primary: "#FF2E88"     # rosa neón
+    secondary: "#22E4FF"   # cian
+    accent: "#FFB020"      # naranja atardecer
+    dark: "#12061F"
+  font_file: ""            # p.ej. assets/fonts/Anton-Regular.ttf (OFL). Vacío = DejaVu Sans Bold
+  subtitle_font: "DejaVu Sans"
+  subtitle_size: 92
+  subtitle_highlight: "#FFE600"
+  subtitle_words_per_chunk: 3
+  subtitle_y: 1330         # posición vertical (px desde arriba)
+  progress_bar: true
+  labels:                  # color de la etiqueta de veracidad
+    OFICIAL: "#1ED760"
+    RUMOR: "#FF9F1C"
+    FILTRACION: "#FF3B3B"
+    TEORIA: "#B15CFF"
+    DATO: "#22E4FF"
+    GUIA: "#3D8BFF"
+
+audio:
+  music_volume: 0.16
+  sfx_volume: 0.55
+  loudness_lufs: -14
+  music_source: auto       # auto = usa assets/music con licencia; si no hay, genera música original
+  music_bpm: 104
+
+assets:
+  library_dir: assets/licensed
+  manifest: assets/licensed/manifest.yaml
+  # Solo se usan archivos declarados en el manifiesto con una de estas licencias.
+  allowed_licenses: [own, cc0, cc-by, cc-by-sa, pexels, pixabay, purchased, written-permission]
+  pexels_fallback: true    # requiere PEXELS_API_KEY; solo b-roll genérico (autos, Miami, playa, neón)
+
+safety:
+  require_human_review: true   # el render marca el video como "pendiente de revisión"

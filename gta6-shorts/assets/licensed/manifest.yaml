@@ -1,0 +1,11 @@
+# Manifiesto de material visual con licencia.
+# El sistema SOLO usa archivos listados aquí con una licencia permitida en config.yaml
+# (assets.allowed_licenses). Todo lo demás se ignora.
+#
+# Ejemplo:
+# - file: miami_noche.jpg          # ruta relativa a assets/licensed/
+#   license: own                   # own | cc0 | cc-by | cc-by-sa | pexels | pixabay | purchased | written-permission
+#   source: "Foto propia"          # URL o descripción del origen
+#   attribution: ""                # obligatorio para cc-by / cc-by-sa (se agrega a la descripción)
+#   tags: [miami, night, neon, city]
+[]

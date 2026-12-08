@@ -1,0 +1,7 @@
+anthropic>=2.18
+edge-tts>=7.0
+feedparser>=6.0
+numpy>=1.26
+Pillow>=10.0
+PyYAML>=6.0
+requests>=2.31
