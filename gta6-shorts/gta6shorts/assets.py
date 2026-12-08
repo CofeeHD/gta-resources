@@ -64,9 +64,19 @@ class AssetLibrary:
                 )
 
     def find(self, query: str) -> Asset | None:
+        if query.startswith("file:"):  # referencia directa a un archivo del manifiesto
+            target = (self.dir / query[5:].strip()).resolve()
+            for a in self.assets:
+                if a.path == target:
+                    self.used.add(a.path)
+                    return a
+            log.warning("No está en el manifiesto (o sin licencia válida): %s", query)
+            return None
         q = _words(query)
         best, score = None, 0.0
         for a in self.assets:
+            if "host" in a.tags:
+                continue
             s = len(q & set(a.tags)) + 0.5 * len(q & _words(a.path.stem))
             if a.path in self.used:
                 s -= 0.75  # preferir variedad
@@ -76,6 +86,14 @@ class AssetLibrary:
             self.used.add(best.path)
             return best
         return self._pexels(query) if self.cfg.get_path("assets.pexels_fallback") else None
+
+    def find_host(self, pose: str) -> Asset | None:
+        """Presentador del canal: PNG transparente con tags [host, <pose>]."""
+        hosts = [a for a in self.assets if "host" in a.tags]
+        for a in hosts:
+            if pose.lower() in a.tags:
+                return a
+        return hosts[0] if hosts else None
 
     # B-roll genérico (autos, playas, neón…). Licencia Pexels: uso gratuito, sin atribución obligatoria.
     def _pexels(self, query: str) -> Asset | None:

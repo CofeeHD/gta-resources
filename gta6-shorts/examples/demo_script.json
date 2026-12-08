@@ -7,8 +7,14 @@
       "narration": "¿Sabías que el mapa de GTA seis ya tiene nombres oficiales?",
       "on_screen_text": "El mapa de GTA 6 ya tiene nombres",
       "label": "OFICIAL",
-      "visual_query": "miami skyline night neon",
-      "emphasis_words": ["oficiales"],
+      "visual_queries": [
+        "file:demo/s01_city_night.jpg",
+        "file:demo/s01_map_table.jpg"
+      ],
+      "host": "point",
+      "emphasis_words": [
+        "oficiales"
+      ],
       "camera": "shake",
       "sfx": "impact"
     },
@@ -16,17 +22,32 @@
       "narration": "Todo pasa en Leonida, el estado ficticio de Rockstar inspirado en Florida.",
       "on_screen_text": "Estado de Leonida",
       "label": "OFICIAL",
-      "visual_query": "florida aerial coast",
-      "emphasis_words": ["Leonida", "Florida"],
+      "visual_queries": [
+        "file:demo/s02_coast_aerial.jpg",
+        "file:demo/s02_car_sunset.jpg"
+      ],
+      "host": "none",
+      "emphasis_words": [
+        "Leonida",
+        "Florida"
+      ],
       "camera": "zoom_in",
       "sfx": "whoosh"
     },
     {
-      "narration": "La estrella es Vice City, con playas, fiesta y rascacielos de neón.",
+      "narration": "La estrella es Vice City... con playas, fiesta y rascacielos de neón.",
       "on_screen_text": "Vice City",
       "label": "OFICIAL",
-      "visual_query": "miami beach neon city",
-      "emphasis_words": ["Vice", "City"],
+      "visual_queries": [
+        "file:demo/s03_neon_boulevard.jpg",
+        "file:demo/s03_beach_party.jpg",
+        "file:demo/s03_skyscrapers.jpg"
+      ],
+      "host": "none",
+      "emphasis_words": [
+        "Vice",
+        "City"
+      ],
       "camera": "pan_right",
       "sfx": "whoosh"
     },
@@ -34,17 +55,32 @@
       "narration": "Al sur están los Leonida Keys, una cadena de islas tropicales.",
       "on_screen_text": "Leonida Keys",
       "label": "OFICIAL",
-      "visual_query": "tropical islands bridge keys",
-      "emphasis_words": ["Keys"],
+      "visual_queries": [
+        "file:demo/s04_bridge_islands.jpg",
+        "file:demo/s04_speedboat.jpg"
+      ],
+      "host": "none",
+      "emphasis_words": [
+        "Keys"
+      ],
       "camera": "pan_left",
       "sfx": "whoosh"
     },
     {
-      "narration": "Luego Grassrivers, un pantano enorme lleno de caimanes, y Port Gellhorn, una zona costera más olvidada.",
+      "narration": "Luego Grassrivers, un pantano ENORME lleno de caimanes, y Port Gellhorn, una zona costera más olvidada.",
       "on_screen_text": "Grassrivers y Port Gellhorn",
       "label": "OFICIAL",
-      "visual_query": "everglades swamp alligator",
-      "emphasis_words": ["Grassrivers", "Gellhorn"],
+      "visual_queries": [
+        "file:demo/s05_alligator.jpg",
+        "file:demo/s05_airboat.jpg",
+        "file:demo/s05_motel.jpg"
+      ],
+      "host": "surprised",
+      "emphasis_words": [
+        "ENORME",
+        "caimanes",
+        "Gellhorn"
+      ],
       "camera": "zoom_out",
       "sfx": "whoosh"
     },
@@ -52,17 +88,31 @@
       "narration": "Y completan la lista Ambrosia, zona industrial, y el Parque Nacional Monte Kalaga.",
       "on_screen_text": "Ambrosia y Monte Kalaga",
       "label": "OFICIAL",
-      "visual_query": "forest national park lake",
-      "emphasis_words": ["Ambrosia", "Kalaga"],
+      "visual_queries": [
+        "file:demo/s06_refinery.jpg",
+        "file:demo/s06_park_lake.jpg"
+      ],
+      "host": "none",
+      "emphasis_words": [
+        "Ambrosia",
+        "Kalaga"
+      ],
       "camera": "pan_up",
       "sfx": "whoosh"
     },
     {
-      "narration": "Ahora, la comunidad está armando mapas con cada fotograma de los tráileres, pero ojo: el tamaño real del mapa NO está confirmado.",
+      "narration": "Ahora, la comunidad está armando mapas con cada fotograma de los tráileres... pero ojo: el tamaño real del mapa NO está confirmado.",
       "on_screen_text": "¿Qué tan grande es?",
       "label": "TEORIA",
-      "visual_query": "map aerial city grid",
-      "emphasis_words": ["NO", "confirmado"],
+      "visual_queries": [
+        "file:demo/s07_gamer_screens.jpg",
+        "file:demo/s07_conspiracy_board.jpg"
+      ],
+      "host": "thinking",
+      "emphasis_words": [
+        "NO",
+        "confirmado"
+      ],
       "camera": "zoom_in",
       "sfx": "glitch"
     },
@@ -70,16 +120,33 @@
       "narration": "¿Cuál zona vas a explorar primero? Déjalo en los comentarios y suscríbete para más de GTA seis.",
       "on_screen_text": "¿Cuál explorarás primero?",
       "label": "DATO",
-      "visual_query": "sunset palm trees",
-      "emphasis_words": ["comentarios", "suscríbete"],
+      "visual_queries": [
+        "file:demo/s08_couple_car.jpg",
+        "file:demo/s01_city_night.jpg"
+      ],
+      "host": "point",
+      "emphasis_words": [
+        "comentarios",
+        "suscríbete"
+      ],
       "camera": "zoom_out",
       "sfx": "riser"
     }
   ],
   "sources": [
-    {"title": "Rockstar Games – Grand Theft Auto VI (sitio oficial)", "url": "https://www.rockstargames.com/VI", "type": "oficial"}
+    {
+      "title": "Rockstar Games – Grand Theft Auto VI (sitio oficial)",
+      "url": "https://www.rockstargames.com/VI",
+      "type": "oficial"
+    }
   ],
-  "hashtags": ["#GTA6", "#GTAVI", "#Leonida", "#ViceCity", "#Shorts"],
-  "description": "Repasamos las regiones de Leonida que Rockstar Games ya presentó en el sitio oficial de GTA VI: Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia y el Parque Nacional Monte Kalaga.",
-  "verification_notes": "Guion de EJEMPLO para probar el render. Nombres de regiones tomados del sitio oficial rockstargames.com/VI. Las descripciones breves de cada zona deben revisarse contra el sitio antes de publicar. El tamaño del mapa se marca como TEORÍA (no confirmado)."
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#Leonida",
+    "#ViceCity",
+    "#Shorts"
+  ],
+  "description": "Repasamos las regiones de Leonida que Rockstar Games ya presentó en el sitio oficial de GTA VI: Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia y el Parque Nacional Monte Kalaga. Las imágenes son ilustrativas (generadas con IA), no capturas del juego.",
+  "verification_notes": "Guion de EJEMPLO. Nombres de regiones tomados del sitio oficial rockstargames.com/VI; revisar las descripciones breves contra el sitio antes de publicar. El tamaño del mapa se marca como TEORÍA. Imágenes: ilustrativas generadas con IA (no son capturas del juego); la descripción lo aclara."
 }

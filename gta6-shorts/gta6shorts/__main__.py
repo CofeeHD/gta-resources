@@ -29,6 +29,8 @@ def main(argv: list[str] | None = None) -> int:
     r = sub.add_parser("render")
     r.add_argument("script")
     r.add_argument("--no-history", action="store_true")
+    r.add_argument("--voice", help="narración ya grabada/generada (mp3/wav)")
+    r.add_argument("--words", help="JSON con tiempos por palabra de --voice [{text,start,end}]")
     sub.add_parser("demo")
     args = ap.parse_args(argv)
 
@@ -49,11 +51,16 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.cmd == "render":
         script = json.loads(Path(args.script).read_text("utf-8"))
-        print(produce(cfg, script, tts_provider=args.tts, record_history=not args.no_history))
+        print(produce(cfg, script, tts_provider=args.tts, record_history=not args.no_history,
+                      voice_file=Path(args.voice) if args.voice else None,
+                      words_file=Path(args.words) if args.words else None))
         return 0
     if args.cmd == "demo":
         script = json.loads(cfg.resolve("examples/demo_script.json").read_text("utf-8"))
-        print(produce(cfg, script, cfg.resolve("output/demo"), tts_provider=args.tts, record_history=False))
+        demo = cfg.resolve("assets/licensed/demo")
+        voice = demo / "narration.mp3" if args.tts is None and (demo / "narration.mp3").exists() else None
+        print(produce(cfg, script, cfg.resolve("output/demo"), tts_provider=args.tts, record_history=False,
+                      voice_file=voice, words_file=demo / "narration_words.json" if voice else None))
         return 0
     return 1
 

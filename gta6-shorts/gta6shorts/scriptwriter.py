@@ -10,6 +10,7 @@ from .config import Config
 from .research import FALLBACK_BETA
 
 LABELS = ["OFICIAL", "RUMOR", "FILTRACION", "TEORIA", "DATO", "GUIA"]
+HOST_POSES = ["none", "point", "surprised", "thinking"]
 CAMERAS = ["zoom_in", "zoom_out", "pan_left", "pan_right", "pan_up", "shake"]
 SFX = ["whoosh", "impact", "riser", "glitch", "none"]
 
@@ -29,12 +30,21 @@ SCRIPT_SCHEMA = {
             "items": {
                 "type": "object",
                 "additionalProperties": False,
-                "required": ["narration", "on_screen_text", "label", "visual_query", "emphasis_words", "camera", "sfx"],
+                "required": ["narration", "on_screen_text", "label", "visual_queries", "emphasis_words", "camera", "sfx", "host"],
                 "properties": {
                     "narration": {"type": "string", "description": "Texto que dice el narrador"},
                     "on_screen_text": {"type": "string", "description": "Texto animado grande, 2-6 palabras"},
                     "label": {"type": "string", "enum": LABELS},
-                    "visual_query": {"type": "string", "description": "Qué imagen/clip mostrar (en inglés, para buscar b-roll)"},
+                    "visual_queries": {
+                        "type": "array",
+                        "items": {"type": "string"},
+                        "description": "2-3 tomas distintas para cortes rápidos (en inglés, para buscar b-roll)",
+                    },
+                    "host": {
+                        "type": "string",
+                        "enum": HOST_POSES,
+                        "description": "Pose del presentador animado: úsalo en el gancho, sorpresas, teorías y el cierre (3-4 escenas máx.)",
+                    },
                     "emphasis_words": {"type": "array", "items": {"type": "string"}},
                     "camera": {"type": "string", "enum": CAMERAS},
                     "sfx": {"type": "string", "enum": SFX},

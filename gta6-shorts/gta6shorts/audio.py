@@ -170,7 +170,15 @@ def sfx_glitch(d: float = 0.35, seed: int = 4) -> np.ndarray:
     return np.stack([y, np.roll(y, 300)], axis=1) * 0.5
 
 
-SFX_BUILDERS = {"whoosh": sfx_whoosh, "impact": sfx_impact, "riser": sfx_riser, "glitch": sfx_glitch}
+def sfx_pop(d: float = 0.18) -> np.ndarray:
+    n = int(d * SR)
+    t = np.arange(n) / SR
+    f = 380 + 900 * np.exp(-t * 40)
+    y = np.sin(2 * np.pi * np.cumsum(f) / SR) * _env(n, 0.001, 0.05)
+    return np.stack([y, y], axis=1) * 0.8
+
+
+SFX_BUILDERS = {"pop": sfx_pop, "whoosh": sfx_whoosh, "impact": sfx_impact, "riser": sfx_riser, "glitch": sfx_glitch}
 
 
 def build_sfx_library(dirpath: Path) -> dict[str, Path]:

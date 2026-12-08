@@ -188,3 +188,62 @@ def _fit_duration(scenes: list[SceneAudio], cfg: Config, workdir: Path) -> list[
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(s.path), "-af", f"atempo={factor:.4f}", str(fast)], check=True)
         out.append(SceneAudio(fast, ffprobe_duration(fast), [Word(w.text, w.start / factor, w.end / factor) for w in s.words]))
     return out
+
+
+# ---------------------------------------------------------------- narración externa
+def _spoken_tokens(words: list[dict]) -> list[Word]:
+    """Quita etiquetas de dirección ([excited], [pause 1s]…) y signos sueltos."""
+    out, inside = [], False
+    for w in words:
+        t = w["text"].strip()
+        if t.startswith("["):
+            inside = True
+        if inside:
+            if t.endswith("]"):
+                inside = False
+            continue
+        if not re.search(r"\w", t):
+            continue
+        out.append(Word(t, float(w["start"]), float(w["end"])))
+    return out
+
+
+def from_external(script: dict, audio: Path, words_json: Path | None, workdir: Path, cfg: Config) -> list[SceneAudio]:
+    """Usa una narración ya generada (p. ej. ElevenLabs/Magnific) y la corta por escena
+    usando los tiempos por palabra. El texto de cada escena debe coincidir con la narración."""
+    import json
+
+    workdir.mkdir(parents=True, exist_ok=True)
+    wav = workdir / "external.wav"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(audio), "-ar", "48000", "-ac", "1", str(wav)], check=True)
+    total = ffprobe_duration(wav)
+    scene_tok = [[t for t in s["narration"].split() if re.search(r"\w", t)] for s in script["scenes"]]
+    if words_json is None:  # sin tiempos: reparto proporcional al número de palabras
+        n = sum(len(t) for t in scene_tok)
+        words, t0 = [], 0.0
+        for toks in scene_tok:
+            d = total * len(toks) / n
+            words += _estimate_words(" ".join(toks), d, t0)
+            t0 += d
+    else:
+        words = _spoken_tokens(json.loads(Path(words_json).read_text("utf-8")))
+    expected = sum(len(t) for t in scene_tok)
+    if len(words) != expected:
+        raise RuntimeError(f"La narración tiene {len(words)} palabras y el guion {expected}: el texto no coincide.")
+
+    # Puntos de corte: a mitad del silencio entre la última palabra de una escena y la primera de la siguiente
+    bounds, idx = [0.0], 0
+    for toks in scene_tok[:-1]:
+        idx += len(toks)
+        bounds.append((words[idx - 1].end + words[idx].start) / 2)
+    bounds.append(total)
+
+    scenes, idx = [], 0
+    for i, toks in enumerate(scene_tok):
+        a, b = bounds[i], bounds[i + 1]
+        out = workdir / f"vo_{i:02d}.wav"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(wav), "-ss", f"{a:.3f}", "-to", f"{b:.3f}", str(out)], check=True)
+        sw = [Word(tok, w.start - a, w.end - a) for tok, w in zip(toks, words[idx : idx + len(toks)])]
+        idx += len(toks)
+        scenes.append(SceneAudio(out, ffprobe_duration(out), sw))
+    return _fit_duration(scenes, cfg, workdir)

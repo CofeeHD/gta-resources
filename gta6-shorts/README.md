@@ -21,7 +21,7 @@ Grand Theft Auto VI en español latino. Formato: 1080×1920 (9:16), 30 o 60 fps,
 | `subtitles.py` | Subtítulos dinámicos ASS: bloques de 3 palabras, la palabra activa en amarillo con efecto "pop" y las palabras clave en rosa neón. |
 | `assets.py` | Biblioteca de imágenes y clips **con licencia declarada** (manifiesto). Opcionalmente usa b-roll genérico de Pexels. Si no hay material, genera un **fondo original** estilo Vice City (atardecer, sol con franjas, cuadrícula y palmeras). También crea las tarjetas de texto animadas con la etiqueta de veracidad. |
 | `audio.py` | **Música synthwave y SFX originales** (whoosh, impact, riser, glitch) generados por código, sin derechos de terceros. |
-| `render.py` | ffmpeg: zoom y paneo con *easing*, temblor de cámara, destello en golpes, textos que entran deslizándose, transiciones (slide, fadewhite, pixelize, zoomin…), barra de progreso, ducking de la música bajo la voz y normalización a -14 LUFS. |
+| `render.py` | ffmpeg: cada escena se divide en **2-3 tomas con cortes rápidos** ("punch-in" + destello), zoom y paneo con *easing*, temblor de cámara, **presentador animado** que entra con rebote y "respira", grano de película, glitch RGB, textos que entran deslizándose, transiciones (slide, fadewhite, pixelize, zoomin…), barra de progreso, ducking de la música bajo la voz y normalización a -14 LUFS. |
 | `pipeline.py` | Orquesta todo y escribe `video.mp4`, `metadata.json`, `description.txt` y `script.json`. |
 
 ## Instalación
@@ -42,7 +42,7 @@ python -m gta6shorts auto                          # investiga, escribe el guion
 python -m gta6shorts auto --category teorias       # fuerza una categoría (ver config.yaml)
 python -m gta6shorts research                      # solo dossier + guion en output/drafts/ para revisarlos
 python -m gta6shorts render output/drafts/x.json   # renderiza un guion revisado o editado
-python -m gta6shorts demo                          # video de ejemplo (examples/demo_script.json)
+python -m gta6shorts demo                          # video de ejemplo con voz IA, 17 imágenes y presentador
 python -m gta6shorts --tts offline demo            # prueba el render sin red (sin voz)
 ```
 
@@ -61,6 +61,23 @@ Con `safety.require_human_review: true` (valor por defecto), cada video sale mar
 # Un guion diario a las 10:17. Lo revisas y luego lo renderizas.
 17 10 * * * cd /ruta/gta6-shorts && python -m gta6shorts research >> data/cron.log 2>&1
 ```
+
+## Presentador animado y tomas múltiples
+
+- Cada escena del guion trae `visual_queries` (2 o 3 tomas) y `host` (`point`, `surprised`, `thinking` o `none`).
+- El presentador es un PNG transparente declarado en el manifiesto con las etiquetas `[host, <pose>]`.
+  El demo trae uno original: un gamer con camisa tropical rosa, en tres poses. Alterna entre los lados izquierdo y derecho y entra con un sonido "pop".
+- Para referirte a un archivo concreto usa `file:ruta/relativa.jpg` en `visual_queries`.
+
+## Narración ya generada (ElevenLabs, Magnific, grabación propia…)
+
+```bash
+python -m gta6shorts render guion.json --voice narracion.mp3 --words tiempos.json
+```
+
+`tiempos.json` es una lista de objetos `{text, start, end}` por palabra. Las etiquetas de dirección como `[excited]` se ignoran.
+El sistema corta el audio por escena en los silencios y sincroniza los subtítulos palabra por palabra.
+Si no pasas `--words`, los tiempos se estiman.
 
 ## Reglas de contenido incluidas
 

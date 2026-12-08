@@ -8,4 +8,117 @@
 #   source: "Foto propia"          # URL o descripción del origen
 #   attribution: ""                # obligatorio para cc-by / cc-by-sa (se agrega a la descripción)
 #   tags: [miami, night, neon, city]
-[]
+- file: demo/s01_city_night.jpg
+  license: ai-generated
+  source: Generada con Magnific para el canal (ilustrativa, no es captura del juego)
+  tags:
+  - city
+  - night
+- file: demo/s01_map_table.jpg
+  license: ai-generated
+  source: Generada con Magnific para el canal (ilustrativa, no es captura del juego)
+  tags:
+  - map
+  - table
+- file: demo/s02_car_sunset.jpg
+  license: ai-generated
+  source: Generada con Magnific para el canal (ilustrativa, no es captura del juego)
+  tags:
+  - car
+  - sunset
+- file: demo/s02_coast_aerial.jpg
+  license: ai-generated
+  source: Generada con Magnific para el canal (ilustrativa, no es captura del juego)
+  tags:
+  - coast
+  - aerial
+- file: demo/s03_beach_party.jpg
+  license: ai-generated
+  source: Generada con Magnific para el canal (ilustrativa, no es captura del juego)
+  tags:
+  - beach
+  - party
+- file: demo/s03_neon_boulevard.jpg
+  license: ai-generated
+  source: Generada con Magnific para el canal (ilustrativa, no es captura del juego)
+  tags:
+  - neon
+  - boulevard
+- file: demo/s03_skyscrapers.jpg
+  license: ai-generated
+  source: Generada con Magnific para el canal (ilustrativa, no es captura del juego)
+  tags:
+  - skyscrapers
+- file: demo/s04_bridge_islands.jpg
+  license: ai-generated
+  source: Generada con Magnific para el canal (ilustrativa, no es captura del juego)
+  tags:
+  - bridge
+  - islands
+- file: demo/s04_speedboat.jpg
+  license: ai-generated
+  source: Generada con Magnific para el canal (ilustrativa, no es captura del juego)
+  tags:
+  - speedboat
+- file: demo/s05_airboat.jpg
+  license: ai-generated
+  source: Generada con Magnific para el canal (ilustrativa, no es captura del juego)
+  tags:
+  - airboat
+- file: demo/s05_alligator.jpg
+  license: ai-generated
+  source: Generada con Magnific para el canal (ilustrativa, no es captura del juego)
+  tags:
+  - alligator
+- file: demo/s05_motel.jpg
+  license: ai-generated
+  source: Generada con Magnific para el canal (ilustrativa, no es captura del juego)
+  tags:
+  - motel
+- file: demo/s06_park_lake.jpg
+  license: ai-generated
+  source: Generada con Magnific para el canal (ilustrativa, no es captura del juego)
+  tags:
+  - park
+  - lake
+- file: demo/s06_refinery.jpg
+  license: ai-generated
+  source: Generada con Magnific para el canal (ilustrativa, no es captura del juego)
+  tags:
+  - refinery
+- file: demo/s07_conspiracy_board.jpg
+  license: ai-generated
+  source: Generada con Magnific para el canal (ilustrativa, no es captura del juego)
+  tags:
+  - conspiracy
+  - board
+- file: demo/s07_gamer_screens.jpg
+  license: ai-generated
+  source: Generada con Magnific para el canal (ilustrativa, no es captura del juego)
+  tags:
+  - gamer
+  - screens
+- file: demo/s08_couple_car.jpg
+  license: ai-generated
+  source: Generada con Magnific para el canal (ilustrativa, no es captura del juego)
+  tags:
+  - couple
+  - car
+- file: demo/host_point.png
+  license: ai-generated
+  source: Presentador original del canal, generado con Magnific
+  tags:
+  - host
+  - point
+- file: demo/host_surprised.png
+  license: ai-generated
+  source: Presentador original del canal, generado con Magnific
+  tags:
+  - host
+  - surprised
+- file: demo/host_thinking.png
+  license: ai-generated
+  source: Presentador original del canal, generado con Magnific
+  tags:
+  - host
+  - thinking

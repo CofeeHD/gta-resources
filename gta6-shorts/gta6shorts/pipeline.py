@@ -57,8 +57,9 @@ def build_metadata(cfg: Config, script: dict, plans, duration: float) -> dict:
         desc += ["Qué es qué en este video:"] + legend + [""]
     if script.get("sources"):
         desc += ["Fuentes:"] + [f"- {s['title']}: {s['url']}" for s in script["sources"]] + [""]
-    credits = sorted({f"{p.visual.attribution} ({p.visual.license}) {p.visual.source}".strip()
-                      for p in plans if p.visual.license in ("cc-by", "cc-by-sa", "pexels") and (p.visual.attribution or p.visual.source)})
+    credits = sorted({f"{v.attribution} ({v.license}) {v.source}".strip()
+                      for p in plans for v in p.visuals
+                      if v.license in ("cc-by", "cc-by-sa", "pexels") and (v.attribution or v.source)})
     if credits:
         desc += ["Créditos de imagen/video:"] + [f"- {c}" for c in credits] + [""]
     desc += ["Música y efectos de sonido: originales, generados para este canal.", DISCLAIMER]
@@ -83,7 +84,7 @@ def build_metadata(cfg: Config, script: dict, plans, duration: float) -> dict:
 
 
 def produce(cfg: Config, script: dict, out_dir: Path | None = None, tts_provider: str | None = None,
-            record_history: bool = True) -> Path:
+            record_history: bool = True, voice_file: Path | None = None, words_file: Path | None = None) -> Path:
     warnings = validate_script(script, cfg)
     for w in warnings:
         log.warning("Guion: %s", w)
@@ -93,7 +94,12 @@ def produce(cfg: Config, script: dict, out_dir: Path | None = None, tts_provider
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=2), "utf-8")
 
-    voice = synthesize_scenes(script, cfg, work / "voice", tts_provider)
+    if voice_file:
+        from .tts import from_external
+
+        voice = from_external(script, voice_file, words_file, work / "voice", cfg)
+    else:
+        voice = synthesize_scenes(script, cfg, work / "voice", tts_provider)
     total = sum(v.duration for v in voice) + cfg.get_path("video.end_padding", 0.6)
     lo, hi = cfg.get_path("video.min_seconds", 30), cfg.get_path("video.max_seconds", 60)
     if not lo <= total <= hi:

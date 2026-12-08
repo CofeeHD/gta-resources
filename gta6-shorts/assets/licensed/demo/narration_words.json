@@ -1,0 +1,647 @@
+[
+{
+"text": "[",
+"start": 0.0,
+"end": 0.016
+},
+{
+"text": "excited,",
+"start": 0.016,
+"end": 0.04
+},
+{
+"text": "fast-",
+"start": 0.048,
+"end": 0.057
+},
+{
+"text": "paced]",
+"start": 0.057,
+"end": 0.072
+},
+{
+"text": "¿",
+"start": 0.08,
+"end": 0.2
+},
+{
+"text": "Sabías",
+"start": 0.2,
+"end": 0.48
+},
+{
+"text": "que",
+"start": 0.52,
+"end": 0.56
+},
+{
+"text": "el",
+"start": 0.6,
+"end": 0.64
+},
+{
+"text": "mapa",
+"start": 0.72,
+"end": 0.96
+},
+{
+"text": "de",
+"start": 1.0,
+"end": 1.04
+},
+{
+"text": "GTA",
+"start": 1.12,
+"end": 1.52
+},
+{
+"text": "seis",
+"start": 1.6,
+"end": 1.84
+},
+{
+"text": "ya",
+"start": 1.92,
+"end": 2.08
+},
+{
+"text": "tiene",
+"start": 2.16,
+"end": 2.4
+},
+{
+"text": "nombres",
+"start": 2.44,
+"end": 2.72
+},
+{
+"text": "oficiales?",
+"start": 2.8,
+"end": 3.64
+},
+{
+"text": "[",
+"start": 3.84,
+"end": 3.88
+},
+{
+"text": "energetic]",
+"start": 3.88,
+"end": 4.0
+},
+{
+"text": "Todo",
+"start": 4.04,
+"end": 4.08
+},
+{
+"text": "pasa",
+"start": 4.16,
+"end": 4.4
+},
+{
+"text": "en",
+"start": 4.44,
+"end": 4.48
+},
+{
+"text": "Leonida,",
+"start": 4.56,
+"end": 5.2
+},
+{
+"text": "el",
+"start": 5.36,
+"end": 5.44
+},
+{
+"text": "estado",
+"start": 5.52,
+"end": 5.76
+},
+{
+"text": "ficticio",
+"start": 5.84,
+"end": 6.24
+},
+{
+"text": "de",
+"start": 6.32,
+"end": 6.4
+},
+{
+"text": "Rockstar",
+"start": 6.48,
+"end": 6.88
+},
+{
+"text": "inspirado",
+"start": 6.96,
+"end": 7.44
+},
+{
+"text": "en",
+"start": 7.52,
+"end": 7.6
+},
+{
+"text": "Florida.",
+"start": 8.0,
+"end": 8.44
+},
+{
+"text": "La",
+"start": 8.48,
+"end": 8.52
+},
+{
+"text": "estrella",
+"start": 8.56,
+"end": 9.12
+},
+{
+"text": "es",
+"start": 9.2,
+"end": 9.44
+},
+{
+"text": "Vice",
+"start": 9.52,
+"end": 9.76
+},
+{
+"text": "City...",
+"start": 9.84,
+"end": 10.24
+},
+{
+"text": "con",
+"start": 10.4,
+"end": 10.56
+},
+{
+"text": "playas,",
+"start": 10.64,
+"end": 11.28
+},
+{
+"text": "fiesta",
+"start": 11.36,
+"end": 11.76
+},
+{
+"text": "y",
+"start": 11.84,
+"end": 11.92
+},
+{
+"text": "rascacielos",
+"start": 12.0,
+"end": 12.88
+},
+{
+"text": "de",
+"start": 12.92,
+"end": 12.96
+},
+{
+"text": "neón.",
+"start": 13.04,
+"end": 13.76
+},
+{
+"text": "Al",
+"start": 13.84,
+"end": 13.92
+},
+{
+"text": "sur",
+"start": 14.0,
+"end": 14.24
+},
+{
+"text": "están",
+"start": 14.32,
+"end": 14.56
+},
+{
+"text": "los",
+"start": 14.64,
+"end": 14.72
+},
+{
+"text": "Leonida",
+"start": 14.8,
+"end": 15.2
+},
+{
+"text": "Keys,",
+"start": 15.28,
+"end": 15.84
+},
+{
+"text": "una",
+"start": 15.92,
+"end": 16.0
+},
+{
+"text": "cadena",
+"start": 16.08,
+"end": 16.4
+},
+{
+"text": "de",
+"start": 16.48,
+"end": 16.56
+},
+{
+"text": "islas",
+"start": 16.64,
+"end": 16.88
+},
+{
+"text": "tropicales.",
+"start": 16.96,
+"end": 17.92
+},
+{
+"text": "Luego",
+"start": 18.0,
+"end": 18.32
+},
+{
+"text": "Grassrivers,",
+"start": 18.48,
+"end": 19.44
+},
+{
+"text": "un",
+"start": 19.52,
+"end": 19.6
+},
+{
+"text": "pantano",
+"start": 19.68,
+"end": 20.16
+},
+{
+"text": "ENORME",
+"start": 20.24,
+"end": 20.96
+},
+{
+"text": "lleno",
+"start": 21.04,
+"end": 21.2
+},
+{
+"text": "de",
+"start": 21.28,
+"end": 21.36
+},
+{
+"text": "caimanes,",
+"start": 21.44,
+"end": 22.24
+},
+{
+"text": "y",
+"start": 22.28,
+"end": 22.32
+},
+{
+"text": "Port",
+"start": 22.48,
+"end": 22.64
+},
+{
+"text": "Gellhorn,",
+"start": 22.72,
+"end": 23.52
+},
+{
+"text": "una",
+"start": 23.6,
+"end": 23.68
+},
+{
+"text": "zona",
+"start": 23.76,
+"end": 23.92
+},
+{
+"text": "costera",
+"start": 24.0,
+"end": 24.4
+},
+{
+"text": "más",
+"start": 24.64,
+"end": 24.8
+},
+{
+"text": "olvidada.",
+"start": 24.88,
+"end": 25.84
+},
+{
+"text": "Y",
+"start": 25.88,
+"end": 25.92
+},
+{
+"text": "completan",
+"start": 26.0,
+"end": 26.4
+},
+{
+"text": "la",
+"start": 26.44,
+"end": 26.48
+},
+{
+"text": "lista",
+"start": 26.56,
+"end": 26.88
+},
+{
+"text": "Ambrosia,",
+"start": 27.04,
+"end": 27.84
+},
+{
+"text": "zona",
+"start": 27.92,
+"end": 28.08
+},
+{
+"text": "industrial,",
+"start": 28.16,
+"end": 28.88
+},
+{
+"text": "y",
+"start": 28.96,
+"end": 29.0
+},
+{
+"text": "el",
+"start": 29.04,
+"end": 29.12
+},
+{
+"text": "Parque",
+"start": 29.28,
+"end": 29.52
+},
+{
+"text": "Nacional",
+"start": 29.6,
+"end": 30.0
+},
+{
+"text": "Monte",
+"start": 30.24,
+"end": 30.52
+},
+{
+"text": "Kalaga.",
+"start": 30.56,
+"end": 31.44
+},
+{
+"text": "[",
+"start": 31.447,
+"end": 31.453
+},
+{
+"text": "conspiratorial,",
+"start": 31.453,
+"end": 31.481
+},
+{
+"text": "lower",
+"start": 31.488,
+"end": 31.494
+},
+{
+"text": "voice]",
+"start": 31.501,
+"end": 31.514
+},
+{
+"text": "Ahora,",
+"start": 31.521,
+"end": 32.081
+},
+{
+"text": "la",
+"start": 32.161,
+"end": 32.241
+},
+{
+"text": "comunidad",
+"start": 32.321,
+"end": 32.801
+},
+{
+"text": "está",
+"start": 32.881,
+"end": 33.094
+},
+{
+"text": "armando",
+"start": 33.148,
+"end": 33.441
+},
+{
+"text": "mapas",
+"start": 33.521,
+"end": 33.841
+},
+{
+"text": "con",
+"start": 34.001,
+"end": 34.161
+},
+{
+"text": "cada",
+"start": 34.241,
+"end": 34.481
+},
+{
+"text": "fotograma",
+"start": 34.561,
+"end": 35.121
+},
+{
+"text": "de",
+"start": 35.161,
+"end": 35.201
+},
+{
+"text": "los",
+"start": 35.281,
+"end": 35.441
+},
+{
+"text": "tráileres...",
+"start": 35.481,
+"end": 36.401
+},
+{
+"text": "pero",
+"start": 36.481,
+"end": 36.601
+},
+{
+"text": "ojo:",
+"start": 36.641,
+"end": 37.281
+},
+{
+"text": "el",
+"start": 37.321,
+"end": 37.361
+},
+{
+"text": "tamaño",
+"start": 37.441,
+"end": 37.841
+},
+{
+"text": "real",
+"start": 37.921,
+"end": 38.161
+},
+{
+"text": "del",
+"start": 38.241,
+"end": 38.321
+},
+{
+"text": "mapa",
+"start": 38.401,
+"end": 38.881
+},
+{
+"text": "NO",
+"start": 38.961,
+"end": 39.121
+},
+{
+"text": "está",
+"start": 39.201,
+"end": 39.441
+},
+{
+"text": "confirmado.",
+"start": 39.521,
+"end": 40.481
+},
+{
+"text": "[",
+"start": 40.489,
+"end": 40.497
+},
+{
+"text": "upbeat,",
+"start": 40.497,
+"end": 40.521
+},
+{
+"text": "friendly]",
+"start": 40.529,
+"end": 40.545
+},
+{
+"text": "¿",
+"start": 40.553,
+"end": 40.561
+},
+{
+"text": "Cuál",
+"start": 40.561,
+"end": 40.641
+},
+{
+"text": "zona",
+"start": 40.721,
+"end": 40.961
+},
+{
+"text": "vas",
+"start": 41.041,
+"end": 41.121
+},
+{
+"text": "a",
+"start": 41.148,
+"end": 41.174
+},
+{
+"text": "explorar",
+"start": 41.201,
+"end": 41.601
+},
+{
+"text": "primero?",
+"start": 41.681,
+"end": 42.401
+},
+{
+"text": "Déjalo",
+"start": 42.441,
+"end": 42.641
+},
+{
+"text": "en",
+"start": 42.721,
+"end": 42.774
+},
+{
+"text": "los",
+"start": 42.828,
+"end": 42.881
+},
+{
+"text": "comentarios",
+"start": 42.961,
+"end": 43.521
+},
+{
+"text": "y",
+"start": 43.601,
+"end": 43.681
+},
+{
+"text": "suscríbete",
+"start": 43.761,
+"end": 44.401
+},
+{
+"text": "para",
+"start": 44.481,
+"end": 44.721
+},
+{
+"text": "más",
+"start": 44.801,
+"end": 44.961
+},
+{
+"text": "de",
+"start": 45.001,
+"end": 45.041
+},
+{
+"text": "GTA",
+"start": 45.121,
+"end": 45.481
+},
+{
+"text": "seis.",
+"start": 45.521,
+"end": 46.241
+}
+]

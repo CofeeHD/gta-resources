@@ -69,6 +69,11 @@ video:
   crf: 18
   preset: medium
   end_padding: 0.6
+  min_shot_seconds: 1.3    # duración mínima de cada toma (cortes rápidos dentro de cada escena)
+
+host:
+  enabled: true            # presentador animado (PNG transparente con tags [host, <pose>] en el manifiesto)
+  height: 760
 
 style:
   # Estilo visual por defecto: "Vice City neón" (rosa/cian/atardecer), editable.
@@ -83,7 +88,7 @@ style:
   subtitle_size: 92
   subtitle_highlight: "#FFE600"
   subtitle_words_per_chunk: 3
-  subtitle_y: 1330         # posición vertical (px desde arriba)
+  subtitle_y: 1120         # posición vertical (px desde arriba)
   progress_bar: true
   labels:                  # color de la etiqueta de veracidad
     OFICIAL: "#1ED760"
@@ -104,7 +109,7 @@ assets:
   library_dir: assets/licensed
   manifest: assets/licensed/manifest.yaml
   # Solo se usan archivos declarados en el manifiesto con una de estas licencias.
-  allowed_licenses: [own, cc0, cc-by, cc-by-sa, pexels, pixabay, purchased, written-permission]
+  allowed_licenses: [own, ai-generated, cc0, cc-by, cc-by-sa, pexels, pixabay, purchased, written-permission]
   pexels_fallback: true    # requiere PEXELS_API_KEY; solo b-roll genérico (autos, Miami, playa, neón)
 
 safety:
